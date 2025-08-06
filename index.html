@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css" />
+  <title>Coding Assesment L2 boilerplate</title>
+  
+</head>
+<body>
+  <h1 class="page-title">Buy 3 and Save 30%</h1>
+  <div class="container">
+    <div class="product-grid" id="productGrid"></div>
+
+    <div class="bundle-sidebar">
+      <h3>Create a Bundle</h3>
+      <p>Add at least <strong>3</strong> products and <strong>Save 30%</strong>.</p>
+      <div class="progress-container">
+        <div class="progress-bar">
+          <div id="progressFill"></div>
+        </div>
+      </div>
+      <div id="bundleItems"></div>
+
+      <div class="bundle-summary">
+        <p>Discount <span id="discount">- $0.00</span></p>
+        <p><strong>Subtotal</strong> <span id="subtotal">$0.00</span></p>
+      </div>
+
+      <button id="addToCartBtn" class="btn primary disabled" disabled>
+        Add 3 Items to Proceed →
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

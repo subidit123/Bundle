@@ -1,0 +1,225 @@
+/* Base Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+}
+
+.page-title {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+/* Product Grid */
+.product-grid {
+  flex: 3;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Product Card */
+.product-card {
+  width: 100%;
+  max-width: 326px;
+  height: 454px;
+  border: 1px solid #ddd;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: scale(1.01);
+}
+
+.product-card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+/* Product Info */
+.product-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.product-title,
+.product-price {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.product-price {
+  font-weight: bold;
+}
+
+/* Buttons */
+.btn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  height: 36px;
+  padding: 8px 12px;
+  border: 1px solid #000;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.btn span {
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #f3f3f3;
+}
+
+.btn.primary {
+  background: #000;
+  color: #fff;
+}
+
+.btn.primary.disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+/* Added Button (with tick) */
+.btn.added {
+  background: linear-gradient(to right, #444, #222);
+  color: #fff;
+  border: 1px solid #444;
+  pointer-events: none;
+}
+
+.btn.added .tick-icon {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  margin-left: auto;
+  vertical-align: middle;
+}
+
+/* Sidebar */
+.bundle-sidebar {
+  flex: 1;
+  border: 1px solid #000;
+  padding: 15px;
+  background: #fff;
+  min-width: 280px;
+}
+
+.progress-container {
+  margin: 10px 0;
+}
+
+.progress-bar {
+  background: #eee;
+  height: 6px;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+#progressFill {
+  background: #000;
+  height: 100%;
+  width: 0%;
+  transition: width 0.3s;
+}
+
+/* Bundle Items */
+.bundle-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 10px 0;
+  gap: 10px;
+}
+
+.bundle-item img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.item-details {
+  flex: 1;
+  font-size: 14px;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.quantity-controls button {
+  background: #eee;
+  border: 1px solid #ccc;
+  padding: 2px 6px;
+  cursor: pointer;
+}
+
+.quantity-controls span {
+  width: 20px;
+  text-align: center;
+}
+
+/* Trash Icon */
+.remove-btn img {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: transform 0.2s;
+}
+
+.remove-btn img:hover {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-card {
+    width: 100%;
+    height: auto;
+  }
+
+  .bundle-sidebar {
+    order: 2;
+    margin-top: 20px;
+  }
+}
